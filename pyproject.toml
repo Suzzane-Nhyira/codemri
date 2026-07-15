@@ -1,0 +1,34 @@
+[project]
+name = "codemri"
+version = "0.1.1"
+description = "Instant code quality reports for your Python projects — style, complexity, and an overall health score in one command"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+authors = [
+    { name = "Suzzane Koranteng", email = "korantengsuzzane@gmail.com" }
+]
+keywords = ["code quality", "linting", "complexity", "cli", "developer tools", "static analysis"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = [
+    "typer>=0.9.0",
+    "rich>=13.0.0",
+    "ruff>=0.4.0",
+    "radon>=6.0.0",
+]
+
+[project.scripts]
+codemri = "codemri.cli:app"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["codemri"]
